@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-ubuntu24.04-arm64.tar.gz",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "9038f9b6314e09d48a14f93f2edcea0132d5dea26eca050fa292a41435522266",
+  "size_bytes": 90610111
+}

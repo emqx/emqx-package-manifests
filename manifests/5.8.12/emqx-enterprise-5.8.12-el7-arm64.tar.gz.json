@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-el7-arm64.tar.gz",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "c23bf4931f762ab186d42444d7cb3b001914ce364bdd510cbdd9dd7729872484",
+  "size_bytes": 90912080
+}

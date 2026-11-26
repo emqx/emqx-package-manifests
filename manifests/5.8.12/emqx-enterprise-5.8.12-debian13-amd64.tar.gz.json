@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-debian13-amd64.tar.gz",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "bf7b45329f539562bd66d87b86b589d7118bf2441970d05b975c6506d299c5d3",
+  "size_bytes": 93574337
+}

@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-ubuntu20.04-arm64.tar.gz",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "a83d03f27e0ad442a78dca368ff8d9a2066168e76fa78a8b3becca5c11c34c98",
+  "size_bytes": 92472875
+}

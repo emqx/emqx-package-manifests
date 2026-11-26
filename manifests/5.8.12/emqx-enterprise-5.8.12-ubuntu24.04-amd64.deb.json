@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-ubuntu24.04-amd64.deb",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "1c24d792dd10996c257c840444946eca1830642af5a2c7f20efcee3dd21a9845",
+  "size_bytes": 60788578
+}

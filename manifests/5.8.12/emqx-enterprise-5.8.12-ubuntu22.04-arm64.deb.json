@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.8.12-ubuntu22.04-arm64.deb",
+  "version": "5.8.12",
+  "git_commit": "ee945abff0486895264985a04b7f727677102e14",
+  "git_tag": "e5.8.12",
+  "git_tag_signed": true,
+  "sha256": "5e0acd9ea5ab40f09bd011cf5072ae947274b9d0dc4c27d13279fd8711440bf4",
+  "size_bytes": 60685512
+}

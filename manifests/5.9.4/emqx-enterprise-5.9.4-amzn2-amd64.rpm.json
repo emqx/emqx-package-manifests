@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-amzn2-amd64.rpm",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "d0ef2595e87b7c0a3e7965fe7cd67108ba99e4afb15bd9a595dfff1a36429907",
+  "size_bytes": 65336552
+}

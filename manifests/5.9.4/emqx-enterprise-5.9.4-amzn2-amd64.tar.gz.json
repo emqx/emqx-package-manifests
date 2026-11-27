@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-amzn2-amd64.tar.gz",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "8fbb7df6b3fadc5657adfb3e87db653c272500d33320ad16b50331445d04988c",
+  "size_bytes": 91304720
+}

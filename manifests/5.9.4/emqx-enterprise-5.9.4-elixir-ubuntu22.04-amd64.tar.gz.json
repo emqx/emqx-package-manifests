@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-elixir-ubuntu22.04-amd64.tar.gz",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "6d3e7ce89e7cbf233522b8d2873ce75d18440921fcaacf7e2c68ff60ca6a8ada",
+  "size_bytes": 101844719
+}

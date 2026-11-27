@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-el10-arm64.tar.gz",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "e650eacdd51c653c225e884cd334efad0fcaa5f75923ec560f9c38a06d997d8b",
+  "size_bytes": 90914131
+}

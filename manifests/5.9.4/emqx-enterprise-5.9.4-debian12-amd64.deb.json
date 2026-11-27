@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-debian12-amd64.deb",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "dfdb8388a43840815a5fb2cc9efa19c2614d506bf732b2e9cf5347bc94696f05",
+  "size_bytes": 60632004
+}

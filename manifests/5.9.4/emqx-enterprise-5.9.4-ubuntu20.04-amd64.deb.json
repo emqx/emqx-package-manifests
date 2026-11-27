@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-ubuntu20.04-amd64.deb",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "2b2ca0b1e2cc4182a458ef11b783e23de29564d5c227f8ace51d0f66958744f1",
+  "size_bytes": 60651276
+}

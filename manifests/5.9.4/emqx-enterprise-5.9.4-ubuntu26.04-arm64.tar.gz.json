@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-ubuntu26.04-arm64.tar.gz",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "b2488de605c26fc2d217c7d318dd2801411709d5e9e5ff87dd1397d583429e3d",
+  "size_bytes": 91471822
+}

@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.9.4-ubuntu26.04-arm64.deb",
+  "version": "5.9.4",
+  "git_commit": "529ea4c0c6797a9cb6912467a5082dac4bf489a7",
+  "git_tag": "e5.9.4",
+  "git_tag_signed": true,
+  "sha256": "6ca87be7a6a140a065f61ff82b2aa3c80cdac611f76a306697f6596a062068fe",
+  "size_bytes": 62632080
+}

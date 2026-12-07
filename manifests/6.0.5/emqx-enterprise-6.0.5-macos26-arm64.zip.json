@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.0.5-macos26-arm64.zip",
+  "version": "6.0.5",
+  "git_commit": "68b7d2f0be1d071718c9350d39088c33767b01cc",
+  "git_tag": "6.0.5",
+  "git_tag_signed": true,
+  "sha256": "86d2fa7a0130699a9d76086147738c909dd4532b8383e96c54f7ad325ae139a8",
+  "size_bytes": 83922680
+}

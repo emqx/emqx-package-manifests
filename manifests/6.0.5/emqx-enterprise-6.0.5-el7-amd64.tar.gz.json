@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.0.5-el7-amd64.tar.gz",
+  "version": "6.0.5",
+  "git_commit": "68b7d2f0be1d071718c9350d39088c33767b01cc",
+  "git_tag": "6.0.5",
+  "git_tag_signed": true,
+  "sha256": "ef88da906ba709b47d456998c4cad08514165329cdb91522525f320525b157f4",
+  "size_bytes": 102276516
+}

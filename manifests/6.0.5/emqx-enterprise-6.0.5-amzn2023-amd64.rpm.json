@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.0.5-amzn2023-amd64.rpm",
+  "version": "6.0.5",
+  "git_commit": "68b7d2f0be1d071718c9350d39088c33767b01cc",
+  "git_tag": "6.0.5",
+  "git_tag_signed": true,
+  "sha256": "10dfef311594874261790f3b7de9aa20f3b103f6788c614142cb7015942616c2",
+  "size_bytes": 78565210
+}

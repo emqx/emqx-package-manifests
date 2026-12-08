@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.10.6-debian13-amd64.tar.gz",
+  "version": "5.10.6",
+  "git_commit": "32fcfada3a3eb7573de1ad1fc8a6c1c51543e87c",
+  "git_tag": "e5.10.6",
+  "git_tag_signed": true,
+  "sha256": "5bccdf12057f26832e2edef456a93288593ce362a772999849b6fb2e73434ce0",
+  "size_bytes": 96260857
+}

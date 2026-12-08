@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-5.10.6-ubuntu26.04-amd64.deb",
+  "version": "5.10.6",
+  "git_commit": "32fcfada3a3eb7573de1ad1fc8a6c1c51543e87c",
+  "git_tag": "e5.10.6",
+  "git_tag_signed": true,
+  "sha256": "8ac49c13f1c498db8c48a39e0cf90d4cc4c6c9afa6877fbfe8032575bb781b11",
+  "size_bytes": 65473148
+}

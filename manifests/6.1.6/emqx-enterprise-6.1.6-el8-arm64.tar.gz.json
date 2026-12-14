@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.1.6-el8-arm64.tar.gz",
+  "version": "6.1.6",
+  "git_commit": "5e28aa4b47373d6995efb3aed727ce8c4b268f6b",
+  "git_tag": "6.1.6",
+  "git_tag_signed": true,
+  "sha256": "0c64360747b84818366fc623ba9882a0ee548b58f43a8ec0b4156266b80f6fd4",
+  "size_bytes": 115901660
+}

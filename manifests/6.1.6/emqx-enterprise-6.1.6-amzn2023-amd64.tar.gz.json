@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.1.6-amzn2023-amd64.tar.gz",
+  "version": "6.1.6",
+  "git_commit": "5e28aa4b47373d6995efb3aed727ce8c4b268f6b",
+  "git_tag": "6.1.6",
+  "git_tag_signed": true,
+  "sha256": "e34187b3c82c8c636af088f3c5e0ed57e533a5308a9cec772ad0190db32dad86",
+  "size_bytes": 114402449
+}

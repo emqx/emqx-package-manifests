@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.1.6-ubuntu22.04-amd64.deb",
+  "version": "6.1.6",
+  "git_commit": "5e28aa4b47373d6995efb3aed727ce8c4b268f6b",
+  "git_tag": "6.1.6",
+  "git_tag_signed": true,
+  "sha256": "0a3a57c35bbb9041b6d4a735c50e445458d97164cd06e03f46c1adf51e0988d0",
+  "size_bytes": 83746264
+}

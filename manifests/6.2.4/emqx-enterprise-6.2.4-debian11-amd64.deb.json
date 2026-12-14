@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.2.4-debian11-amd64.deb",
+  "version": "6.2.4",
+  "git_commit": "7275d8df56a80a4af40d979ece6d5f0ad8a1b970",
+  "git_tag": "6.2.4",
+  "git_tag_signed": true,
+  "sha256": "0142d150016b7d7c3816ec6a780969b3e36196030262d9ae61de64fede2eb251",
+  "size_bytes": 84509596
+}

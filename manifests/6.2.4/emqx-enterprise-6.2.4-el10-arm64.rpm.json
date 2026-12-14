@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.2.4-el10-arm64.rpm",
+  "version": "6.2.4",
+  "git_commit": "7275d8df56a80a4af40d979ece6d5f0ad8a1b970",
+  "git_tag": "6.2.4",
+  "git_tag_signed": true,
+  "sha256": "9b46811f126187d277dde639532acce1496cf5ad0fdf039921ab555565331037",
+  "size_bytes": 86060154
+}

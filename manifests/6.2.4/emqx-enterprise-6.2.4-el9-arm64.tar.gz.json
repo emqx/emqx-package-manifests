@@ -1,0 +1,9 @@
+{
+  "filename": "emqx-enterprise-6.2.4-el9-arm64.tar.gz",
+  "version": "6.2.4",
+  "git_commit": "7275d8df56a80a4af40d979ece6d5f0ad8a1b970",
+  "git_tag": "6.2.4",
+  "git_tag_signed": true,
+  "sha256": "a13e7dd5d03011e103ac4e901d64b0a7d16eac5dcf9f4caba8dc4b3e5f105637",
+  "size_bytes": 112152086
+}
